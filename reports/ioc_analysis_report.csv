@@ -1,0 +1,7 @@
+IOC,Type,Source,Confidence,Risk Score,Severity,Validation
+192.0.2.10,IP,AlienVault OTX,90,86,CRITICAL,Valid
+198.51.100.20,IP,AbuseIPDB,70,64,HIGH,Valid
+malicious-example.test,DOMAIN,URLhaus,95,92,CRITICAL,Valid
+example.com,DOMAIN,Manual,20,30,MEDIUM,Valid
+https://example.test/login,URL,ThreatFox,85,76,CRITICAL,Valid
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,HASH,MalwareBazaar,95,93,CRITICAL,Valid

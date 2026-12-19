@@ -1,0 +1,7 @@
+﻿ioc_type,value,source,confidence,source_reputation,recency,internal_sightings,description
+ip,192.0.2.10,AlienVault OTX,90,85,90,80,Synthetic suspicious IP
+ip,198.51.100.20,AbuseIPDB,70,75,60,40,Synthetic suspicious IP
+domain,malicious-example.test,URLhaus,95,90,95,85,Synthetic suspicious domain
+domain,example.com,Manual,20,20,90,0,Benign training example
+url,https://example.test/login,ThreatFox,85,80,75,60,Synthetic suspicious URL
+hash,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,MalwareBazaar,95,95,90,90,Synthetic SHA256 indicator
